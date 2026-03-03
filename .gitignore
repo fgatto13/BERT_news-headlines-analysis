@@ -217,8 +217,3 @@ __marimo__/
 
 # MacOS
 .DS_Store
-
-# Images (too large for git)
-*.png
-*.jpg
-*.jpeg
